@@ -1,0 +1,9 @@
+{
+  "name": "studygenius-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "StudyGenius AI - FUGUS student learning platform",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": {}
+}
